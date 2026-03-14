@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Face Recognition</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<script defer src="{{ url_for('static', filename='face.js') }}"></script>
+
+</head>
+
+<body>
+
+<div class="face-container">
+
+<h1>🔐 Face Recognition Login</h1>
+
+<video id="video" width="320" height="240" autoplay></video>
+
+<p id="status">Scanning face...</p>
+
+</div>
+
+</body>
+
+</html>

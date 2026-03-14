@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>CAPTCHA</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="captcha-box">
+
+<h1>🤖 Prove You Are Human</h1>
+
+<p>What is 7 × 8 ?</p>
+
+<button onclick="wrong()">54</button>
+<button onclick="wrong()">63</button>
+<button onclick="correct()">56</button>
+<button onclick="wrong()">49</button>
+
+</div>
+
+<script>
+
+function wrong(){
+alert("Wrong answer 😡 Try again!")
+}
+
+function correct(){
+window.location.href="/journal"
+}
+
+</script>
+
+</body>
+
+</html>

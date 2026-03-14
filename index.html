@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Still Alive Journal</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>Still Alive Journal</h1>
+
+<p id="timer">Next survival check in: 60 seconds</p>
+
+<textarea id="journal" placeholder="Write your thoughts..."></textarea>
+
+<br><br>
+
+<button onclick="stillAlive()">STILL ALIVE</button>
+<button onclick="saveJournal()">SAVE ENTRY</button>
+
+<!-- Popup -->
+<div id="alertBox" class="popup">
+<div class="popup-content">
+
+<h2>⚠ Survival Check Failed</h2>
+
+<p>Your journal entry:</p>
+
+<div id="missedText"></div>
+
+<button onclick="closePopup()">Close</button>
+
+</div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
